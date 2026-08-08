@@ -1,5 +1,3 @@
-You're right. The issue was the nested code fences inside the outer Markdown block. Here is the entire README in one single copyable Markdown code block; the inner ASCII/code examples use ~~~ so nothing breaks out.
-
 # Awesome Control Theory [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > A curated list of resources for **Control Theory, Control Engineering, and Autonomous Systems**.
