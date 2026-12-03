@@ -721,6 +721,7 @@ Pull requests that improve organization, fix broken links, or add high-quality r
 
 ## Related Awesome Lists
 
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) — Bilingual reference to robotics hardware, control software, simulators and datasets.
 - [Awesome Robotics](https://github.com/Kiloreux/awesome-robotics)
 - [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning)
 - [Awesome Reinforcement Learning](https://github.com/aikorea/awesome-rl)
